@@ -1,0 +1,55 @@
+table {
+    border-spacing: 0 10px;
+}
+input[type="submit"],
+input[type="reset"] {
+    margin-top: 10px;
+    padding: 5px 15px;
+}
+input[type="text"],
+input[type="password"],
+select {
+    border: 1px solid rgb(16, 156, 202);
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 16px;
+  height: 16px;
+  border: 1px solid rgb(16, 156, 202);
+  background: #fff;
+  vertical-align: middle;
+  margin-right: 6px;
+}
+
+input[type="radio"] {
+  border-radius: 50%;
+}
+
+input[type="checkbox"] {
+  border-radius: 2px;
+}
+
+input[type="radio"]:checked {
+  background: radial-gradient(circle, #4a6fd1 45%, #fff 50%);
+}
+
+input[type="checkbox"]:checked {
+  background: #4a6fd1;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    border: 1px solid rgb(16, 156, 202);
+    padding: 5px 15px;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+input[type="submit"]:focus,
+input[type="reset"]:focus {
+    outline: 2px solid rgb(16, 156, 202);
+}
+

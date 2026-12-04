@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Layout</title> 
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form>
+        <table>
+            <tr>
+                <td><label>Username:</label></td>
+                <td><input type="text"></td>
+            </tr>
+            <tr>
+                <td><label>Password:</label></td>
+                <td><input type="password"></td>
+            </tr>
+            <tr>
+                <td><label>City of <br>Employment:<br></label></td>
+                <td><input type="text"></td>
+            </tr>
+            <tr>
+                <td><label>Web server:</label></td>
+                <td><select>
+                    <option>-choose a Server-</option>
+                    <option>Apache</option>
+                    <option>Nginx</option>
+                    <option>IIS</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td><label>Please specify <br>your role:<br></label></td>
+                <td><input type="radio" name="role" value="Admin"> Admin<br>
+                    <input type="radio" name="role" value="Engineer"> Engineer<br>
+                    <input type="radio" name="role" value="manager"> Manager<br>
+                    <input type="radio" name="role" value="Guest"> Guest</td>
+            </tr>
+            <tr>
+                <td><label>Single Sign-on <br>to the following:<br></label></td>
+                <td><input type="checkbox" name="sso" value="Mail"> Mail<br>
+                    <input type="checkbox" name="sso" value="Payroll"> Payroll<br>
+                    <input type="checkbox" name="sso" value="Self-service"> Self-service</td>
+            </tr>
+            <tr>
+                <td colspan="2" style="padding-left: 100px;"> 
+                <input type="submit" value="Login">
+                <input type="reset" value="Reset">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
